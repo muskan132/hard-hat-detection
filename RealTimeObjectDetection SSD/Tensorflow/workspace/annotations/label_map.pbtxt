@@ -1,0 +1,12 @@
+item { 
+	name:'Helmet'
+	id:1
+}
+item { 
+	name:'Person'
+	id:2
+}
+item { 
+	name:'Head'
+	id:3
+}
